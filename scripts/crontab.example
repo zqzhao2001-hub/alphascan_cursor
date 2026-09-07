@@ -1,0 +1,13 @@
+# AlphaScan 定时任务示例（自建服务器）
+# 安装： crontab -e  粘贴下面几行
+# 日志写到项目目录（ubuntu 通常写不了 /var/log）
+# 时间 = 服务器本地时区
+
+# 热门币：每天 08:00（15 个）
+0 8 * * * cd /home/ubuntu/apps/alphascan && npm run daily -- --trending 15 --new 0 >> /home/ubuntu/apps/alphascan/logs/daily.log 2>&1
+
+# 打新币：00:00 / 08:00 / 16:00，每批 ~10 个
+0 0,8,16 * * * cd /home/ubuntu/apps/alphascan && npm run daily -- --trending 0 --new 10 >> /home/ubuntu/apps/alphascan/logs/new.log 2>&1
+
+# 检查点回查：每 10 分钟（把 SECRET 换成 .env.local 里的 CRON_SECRET）
+*/10 * * * * curl -sf "http://127.0.0.1:3010/api/cron/verify?limit=60&key=SECRET" >> /home/ubuntu/apps/alphascan/logs/verify.log 2>&1

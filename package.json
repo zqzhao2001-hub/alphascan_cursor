@@ -1,0 +1,38 @@
+{
+  "name": "alphascan",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "daily": "tsx scripts/daily.ts",
+    "migrate:calibration": "tsx scripts/migrate-calibration.ts",
+    "migrate:horizons": "tsx scripts/migrate-horizons.ts",
+    "train:calibration": "tsx scripts/train-calibration.ts",
+    "export:training": "tsx scripts/export-training.ts"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.1.0",
+    "drizzle-orm": "^0.45.2",
+    "eventsource-parser": "^3.1.0",
+    "next": "16.2.10",
+    "openai": "^6.48.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "resend": "^6.18.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "drizzle-kit": "^0.31.10",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.10",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.1",
+    "typescript": "^5"
+  }
+}

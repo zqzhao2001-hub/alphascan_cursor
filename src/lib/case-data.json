@@ -1,0 +1,130 @@
+[
+  {
+    "name": "SQUID Game Token",
+    "chain": "bsc",
+    "features": { "sell_tax": 1.0, "lp_locked": false, "top10_rate": 0.92, "age_hours": 48, "holder_count": 40000 },
+    "outcome": "rug_pull",
+    "days_to_death": 7,
+    "description": "卖税100%的经典貔貅盘，用户买入后完全无法卖出"
+  },
+  {
+    "name": "SafeMoon V1",
+    "chain": "bsc",
+    "features": { "sell_tax": 0.1, "lp_locked": false, "top10_rate": 0.45, "age_hours": 720, "holder_count": 200000 },
+    "outcome": "slow_rug",
+    "days_to_death": 365,
+    "description": "初期社区驱动暴涨，后续团队持续抛售，缓慢归零"
+  },
+  {
+    "name": "AnubisDAO",
+    "chain": "ethereum",
+    "features": { "sell_tax": 0, "lp_locked": false, "top10_rate": 0.78, "age_hours": 20, "holder_count": 500 },
+    "outcome": "rug_pull",
+    "days_to_death": 1,
+    "description": "募资后 LP 未锁，开发者直接撤走全部流动性"
+  },
+  {
+    "name": "LUNA/UST",
+    "chain": "terra",
+    "features": { "sell_tax": 0, "lp_locked": true, "top10_rate": 0.35, "age_hours": 8760, "holder_count": 500000 },
+    "outcome": "death_spiral",
+    "days_to_death": 3,
+    "description": "算法稳定币脱锚引发死亡螺旋，3天内从$80跌至$0.0001"
+  },
+  {
+    "name": "Bitconnect",
+    "chain": "ethereum",
+    "features": { "sell_tax": 0, "lp_locked": true, "top10_rate": 0.6, "age_hours": 17520, "holder_count": 100000 },
+    "outcome": "ponzi_collapse",
+    "days_to_death": 730,
+    "description": "庞氏骗局，承诺高收益直到资金链断裂"
+  },
+  {
+    "name": "Hawk Tuah (HAWK)",
+    "chain": "solana",
+    "features": { "sell_tax": 0, "lp_locked": false, "top10_rate": 0.9, "age_hours": 1, "holder_count": 3000 },
+    "outcome": "rug_pull",
+    "days_to_death": 0.5,
+    "description": "名人发币典型模式：上线即巅峰，内部人高位抛售，散户接盘"
+  },
+  {
+    "name": "Mango Markets Exploit",
+    "chain": "solana",
+    "features": { "sell_tax": 0, "lp_locked": true, "top10_rate": 0.65, "age_hours": 4380, "holder_count": 5000 },
+    "outcome": "exploit",
+    "days_to_death": 1,
+    "description": "预言机操纵攻击，攻击者人为拉高代币价格后借贷抽干协议"
+  },
+  {
+    "name": "Iron Finance (TITAN)",
+    "chain": "polygon",
+    "features": { "sell_tax": 0, "lp_locked": true, "top10_rate": 0.4, "age_hours": 2160, "holder_count": 30000 },
+    "outcome": "death_spiral",
+    "days_to_death": 1,
+    "description": "部分抵押稳定币脱锚，大户挤兑引发银行挤提式崩盘"
+  },
+  {
+    "name": "典型 Pump.fun 诈骗",
+    "chain": "solana",
+    "features": { "sell_tax": 0, "lp_locked": false, "top10_rate": 0.85, "age_hours": 0.5, "holder_count": 50 },
+    "outcome": "rug_pull",
+    "days_to_death": 0.1,
+    "description": "开发者bundled买入后立刻在bonding curve毕业时撤池"
+  },
+  {
+    "name": "FTT (FTX Token)",
+    "chain": "ethereum",
+    "features": { "sell_tax": 0, "lp_locked": true, "top10_rate": 0.8, "age_hours": 26280, "holder_count": 200000 },
+    "outcome": "fraud_collapse",
+    "days_to_death": 5,
+    "description": "交易所自有代币用作抵押品，挤兑后价值归零"
+  },
+  {
+    "name": "Celsius (CEL)",
+    "chain": "ethereum",
+    "features": { "sell_tax": 0, "lp_locked": true, "top10_rate": 0.55, "age_hours": 17520, "holder_count": 150000 },
+    "outcome": "fraud_collapse",
+    "days_to_death": 14,
+    "description": "借贷平台资不抵债，暂停提款后代币崩盘"
+  },
+  {
+    "name": "典型蜜罐代币",
+    "chain": "bsc",
+    "features": { "sell_tax": 1.0, "lp_locked": false, "top10_rate": 0.95, "age_hours": 2, "holder_count": 100 },
+    "outcome": "honeypot",
+    "days_to_death": 0,
+    "description": "合约限制卖出，买入即被困"
+  },
+  {
+    "name": "Solana 中等集中度项目（存活）",
+    "chain": "solana",
+    "features": { "sell_tax": 0, "lp_locked": false, "top10_rate": 0.55, "age_hours": 2000, "holder_count": 5000 },
+    "outcome": "survived_volatile",
+    "days_to_death": -1,
+    "description": "Top10集中度中等偏高但有真实社区，波动大但未归零，需持续观察团队动向"
+  },
+  {
+    "name": "隐私/ZK 赛道项目（典型）",
+    "chain": "solana",
+    "features": { "sell_tax": 0, "lp_locked": false, "top10_rate": 0.5, "age_hours": 5000, "holder_count": 3000 },
+    "outcome": "survived_volatile",
+    "days_to_death": -1,
+    "description": "隐私赛道项目往往高市值低流动性比，解锁和做市商操作会带来周期性抛压"
+  },
+  {
+    "name": "VC 重仓项目解锁暴跌",
+    "chain": "solana",
+    "features": { "sell_tax": 0, "lp_locked": true, "top10_rate": 0.7, "age_hours": 4000, "holder_count": 8000 },
+    "outcome": "unlock_dump",
+    "days_to_death": -1,
+    "description": "VC 投资代币解锁后大量抛售，价格持续阴跌 60%-80%，但项目本身仍在运营"
+  },
+  {
+    "name": "低流动性高市值项目",
+    "chain": "solana",
+    "features": { "sell_tax": 0, "lp_locked": false, "top10_rate": 0.6, "age_hours": 3000, "holder_count": 4000 },
+    "outcome": "illiquid_risk",
+    "days_to_death": -1,
+    "description": "市值/流动性比超 200x，账面市值虚高，大额卖出会造成严重滑点和暴跌"
+  }
+]

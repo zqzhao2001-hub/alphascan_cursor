@@ -1,0 +1,256 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,400..600&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  --lime: #cdfa00;
+  --lime-deep: #b8e300;
+  --cream: #f0efe9;
+  --ink: #12120f;
+  --ink-soft: #3a3a34;
+}
+
+html.dark {
+  --lime: #cdfa00;
+  --lime-deep: #b8e300;
+  --cream: #141410;
+  --ink: #f0efe9;
+  --ink-soft: #c8c7bf;
+}
+
+@theme {
+  --color-lime: #cdfa00;
+  --color-lime-deep: #b8e300;
+  --color-cream: #f0efe9;
+  --color-ink: #12120f;
+}
+
+html.dark {
+  --color-cream: #141410;
+  --color-ink: #f0efe9;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: var(--cream);
+  color: var(--ink);
+}
+
+/* High-contrast serif display face for headings, à la the reference */
+.font-display {
+  font-family: "Fraunces", Georgia, "Times New Roman", serif;
+  letter-spacing: -0.01em;
+}
+
+/* Clean humanist sans for the sub-headline — pairs with Fraunces without clashing */
+.font-sub {
+  font-family: "DM Sans", "Inter", system-ui, sans-serif;
+  letter-spacing: 0.01em;
+}
+
+/* Scattered pill tag, slightly rotated like stickers */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  border: 1.5px solid var(--ink);
+  border-radius: 9999px;
+  background: var(--lime);
+  color: var(--ink);
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 2px 2px 0 rgba(18, 18, 15, 0.9);
+}
+
+/* ---------------------------------------------------------------------------
+   Motion system
+   All entrance animations use a soft ease-out; floats use ease-in-out.
+   Everything degrades gracefully under prefers-reduced-motion (see bottom).
+--------------------------------------------------------------------------- */
+
+/* Rise + fade in, for headline lines / search card */
+@keyframes rise-in {
+  0% { opacity: 0; transform: translateY(28px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Sticker pop: scale + rotate settle, slightly springy */
+@keyframes sticker-pop {
+  0% { opacity: 0; transform: scale(0.6) rotate(var(--rot, 0deg)); }
+  60% { opacity: 1; transform: scale(1.08) rotate(var(--rot, 0deg)); }
+  100% { opacity: 1; transform: scale(1) rotate(var(--rot, 0deg)); }
+}
+
+/* Lime circle rising up from below — keep -50% X so wide circles stay centered */
+@keyframes circle-rise {
+  0% { opacity: 0; transform: translate(-50%, 80px); }
+  100% { opacity: 1; transform: translate(-50%, 0); }
+}
+
+/* Gentle floating loop for scattered tags */
+@keyframes tag-float {
+  0%, 100% { transform: translateY(0) rotate(var(--rot, 0deg)); }
+  50% { transform: translateY(-10px) rotate(var(--rot, 0deg)); }
+}
+
+/* Dropdown row fade-in */
+@keyframes row-in {
+  0% { opacity: 0; transform: translateY(6px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Loading dots bounce */
+@keyframes dot-bounce {
+  0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+  40% { transform: translateY(-4px); opacity: 1; }
+}
+
+/* Eye lid blink: a cream shutter sweeping down and up */
+@keyframes blink {
+  0%, 92%, 100% { transform: scaleY(0); }
+  95%, 97% { transform: scaleY(1); }
+}
+
+/* Drowsy: eyelid rests half-closed and breathes slowly (sleepy) */
+@keyframes drowse-lid {
+  0%, 100% { transform: scaleY(0.6); }
+  50% { transform: scaleY(0.72); }
+}
+
+/* Drowsy pupil: droops down and sways lazily side to side */
+@keyframes drowse-pupil {
+  0%, 100% { transform: translate(-5px, var(--droop, 14px)); }
+  50% { transform: translate(5px, calc(var(--droop, 14px) + 3px)); }
+}
+
+/* Startle pulse: the whole eye jolts open when woken up */
+@keyframes eye-startle {
+  0% { transform: scale(1); }
+  20% { transform: scale(1.08); }
+  45% { transform: scale(0.98); }
+  70% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+/* Fall asleep: lids slowly heavy, with a tiny flutter before settling half-closed */
+@keyframes doze-lid {
+  0% { transform: scaleY(0); }
+  25% { transform: scaleY(0.18); }
+  45% { transform: scaleY(0.42); }
+  58% { transform: scaleY(0.32); }
+  78% { transform: scaleY(0.55); }
+  100% { transform: scaleY(0.62); }
+}
+
+@keyframes doze-pupil {
+  0% { transform: translate(0, 0); }
+  40% { transform: translate(-2px, 4px); }
+  70% { transform: translate(3px, 8px); }
+  100% { transform: translate(0, 12px); }
+}
+
+/* Wake from drowsy: two hard blinks, then heavy lids slowly clear */
+@keyframes wake-lid {
+  0% { transform: scaleY(0.68); }
+  10% { transform: scaleY(1); }
+  18% { transform: scaleY(0.4); }
+  28% { transform: scaleY(1); }
+  38% { transform: scaleY(0.28); }
+  48% { transform: scaleY(0.55); }
+  58% { transform: scaleY(0.12); }
+  68% { transform: scaleY(0.38); }
+  80% { transform: scaleY(0.06); }
+  90% { transform: scaleY(0.18); }
+  100% { transform: scaleY(0); }
+}
+
+/* Pupil climbs up from a droop while waking */
+@keyframes wake-pupil {
+  0% { transform: translate(0, 12px); }
+  35% { transform: translate(3px, 9px); }
+  60% { transform: translate(-2px, 4px); }
+  100% { transform: translate(0, 0); }
+}
+
+/* Nav CTA: mostly still, then a tiny attention nudge every cycle */
+@keyframes attn-nudge {
+  0%, 82%, 100% { transform: translateY(0) rotate(0deg); }
+  86% { transform: translateY(-3px) rotate(-2.5deg); }
+  90% { transform: translateY(1px) rotate(2deg); }
+  94% { transform: translateY(-2px) rotate(-1deg); }
+  97% { transform: translateY(0) rotate(0.5deg); }
+}
+
+.nav-attn {
+  opacity: 0;
+  animation:
+    sticker-pop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.08s forwards,
+    attn-nudge 4.8s ease-in-out 1.2s infinite;
+}
+.nav-attn:hover {
+  animation-play-state: paused;
+  transform: translateY(-2px);
+}
+
+/* --- utility classes --- */
+.anim-rise {
+  opacity: 0;
+  animation: rise-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.anim-pop {
+  opacity: 0;
+  animation: sticker-pop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+.anim-circle {
+  opacity: 0;
+  animation: circle-rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Float loop applied after entrance (via delay) */
+.tag-float {
+  animation: tag-float 5s ease-in-out infinite;
+}
+
+/* Danmu marquee: seamless loop of a duplicated row */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marquee 40s linear infinite;
+}
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+.marquee-mask {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+}
+
+/* Scroll reveal: hidden until .is-visible is toggled by IntersectionObserver */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-attn {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  .anim-circle {
+    animation: none;
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  .tag-float { animation: none; }
+  .marquee-track { animation: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .eye-startle, .eye-wake-lid, .eye-wake-pupil, .eye-doze-lid, .eye-doze-pupil { animation: none !important; }
+  .eye-lid, .eye-pupil { transition: none !important; }
+}

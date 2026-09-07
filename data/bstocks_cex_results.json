@@ -1,0 +1,282 @@
+[
+  {
+    "symbol": "AXTIB",
+    "name": "AXT (bStocks)",
+    "binancePrice": 47.04,
+    "volume24h": 46798.5521,
+    "circulatingSupply": 65420000,
+    "marketCap": 3077356800,
+    "tags": [
+      "bStocks",
+      "newListing"
+    ],
+    "stockToken": {
+      "isStockToken": true,
+      "issuer": "Backed Finance / Binance",
+      "isVerifiedIssuer": true,
+      "underlyingTicker": "AXT",
+      "underlyingName": "AXT Inc",
+      "tokenType": "single",
+      "warnings": [],
+      "anchor": {
+        "onChainPrice": 47.04,
+        "realStockPrice": null,
+        "deviationPct": null,
+        "status": "no_data"
+      }
+    }
+  },
+  {
+    "symbol": "CRWVB",
+    "name": "CoreWeave (bStocks)",
+    "binancePrice": 72.98,
+    "volume24h": 7992.3382,
+    "circulatingSupply": 447570000,
+    "marketCap": 32663658600,
+    "tags": [
+      "bStocks",
+      "newListing"
+    ],
+    "stockToken": {
+      "isStockToken": true,
+      "issuer": "Backed Finance / Binance",
+      "isVerifiedIssuer": true,
+      "underlyingTicker": "CRWV",
+      "underlyingName": "CoreWeave",
+      "tokenType": "single",
+      "warnings": [],
+      "anchor": {
+        "onChainPrice": 72.98,
+        "realStockPrice": 71.88,
+        "deviationPct": 1.53,
+        "status": "minor_deviation"
+      }
+    }
+  },
+  {
+    "symbol": "INTWB",
+    "name": "GraniteShares 2X Long INTC ETF (bStocks)",
+    "binancePrice": 21.43,
+    "volume24h": 186130.9024,
+    "circulatingSupply": 13930000,
+    "marketCap": 298519900,
+    "tags": [
+      "bStocks",
+      "newListing"
+    ],
+    "stockToken": {
+      "isStockToken": true,
+      "issuer": "Backed Finance / Binance",
+      "isVerifiedIssuer": true,
+      "underlyingTicker": "INTC",
+      "underlyingName": "Intel",
+      "tokenType": "leveraged",
+      "warnings": [
+        "杠杆代币：存在强制再平衡损耗，不适合长期持有"
+      ],
+      "anchor": {
+        "onChainPrice": 21.43,
+        "realStockPrice": 92.32,
+        "deviationPct": -76.79,
+        "status": "major_deviation"
+      }
+    }
+  },
+  {
+    "symbol": "KORUB",
+    "name": "South Korea Bull 3X ETF (bStocks)",
+    "binancePrice": 19.02,
+    "volume24h": 236967.5926,
+    "circulatingSupply": 74600000,
+    "marketCap": 1418892000,
+    "tags": [
+      "bStocks",
+      "newListing"
+    ],
+    "stockToken": {
+      "isStockToken": true,
+      "issuer": "Backed Finance / Binance",
+      "isVerifiedIssuer": true,
+      "underlyingTicker": "EWY",
+      "underlyingName": "Korea ETF",
+      "tokenType": "leveraged",
+      "warnings": [
+        "杠杆代币：存在强制再平衡损耗，不适合长期持有"
+      ],
+      "anchor": {
+        "onChainPrice": 19.02,
+        "realStockPrice": 162.96,
+        "deviationPct": -88.33,
+        "status": "major_deviation"
+      }
+    }
+  },
+  {
+    "symbol": "MUUB",
+    "name": "Direxion MU Bull 2X ETF (bStocks)",
+    "binancePrice": 32.22,
+    "volume24h": 38645.3421,
+    "circulatingSupply": 161900000,
+    "marketCap": 5216418000,
+    "tags": [
+      "bStocks",
+      "newListing"
+    ],
+    "stockToken": {
+      "isStockToken": true,
+      "issuer": "Backed Finance / Binance",
+      "isVerifiedIssuer": true,
+      "underlyingTicker": "MU",
+      "underlyingName": "Micron (Leveraged)",
+      "tokenType": "leveraged",
+      "warnings": [
+        "杠杆代币：存在强制再平衡损耗，不适合长期持有"
+      ],
+      "anchor": {
+        "onChainPrice": 32.22,
+        "realStockPrice": 920.95,
+        "deviationPct": -96.5,
+        "status": "major_deviation"
+      }
+    }
+  },
+  {
+    "symbol": "MVLLB",
+    "name": "GraniteShares 2X Long MRVL ETF (bStocks)",
+    "binancePrice": 23.13,
+    "volume24h": 19158.9352,
+    "circulatingSupply": 10850000,
+    "marketCap": 250960500,
+    "tags": [
+      "bStocks",
+      "newListing"
+    ],
+    "stockToken": {
+      "isStockToken": true,
+      "issuer": "Backed Finance / Binance",
+      "isVerifiedIssuer": true,
+      "underlyingTicker": "MRVL",
+      "underlyingName": "Marvell",
+      "tokenType": "leveraged",
+      "warnings": [
+        "杠杆代币：存在强制再平衡损耗，不适合长期持有"
+      ],
+      "anchor": {
+        "onChainPrice": 23.13,
+        "realStockPrice": 194.23,
+        "deviationPct": -88.09,
+        "status": "major_deviation"
+      }
+    }
+  },
+  {
+    "symbol": "ORCLB",
+    "name": "Oracle (bStocks)",
+    "binancePrice": 116.4,
+    "volume24h": 8479.11191,
+    "circulatingSupply": 2880000000,
+    "marketCap": 335232000000,
+    "tags": [
+      "bStocks",
+      "newListing"
+    ],
+    "stockToken": {
+      "isStockToken": true,
+      "issuer": "Backed Finance / Binance",
+      "isVerifiedIssuer": true,
+      "underlyingTicker": "ORCL",
+      "underlyingName": "Oracle",
+      "tokenType": "single",
+      "warnings": [],
+      "anchor": {
+        "onChainPrice": 116.4,
+        "realStockPrice": 114.99,
+        "deviationPct": 1.23,
+        "status": "minor_deviation"
+      }
+    }
+  },
+  {
+    "symbol": "QNTB",
+    "name": "Quantinuum (bStocks)",
+    "binancePrice": 53.64,
+    "volume24h": 15499.908,
+    "circulatingSupply": 31360000,
+    "marketCap": 1682150400,
+    "tags": [
+      "bStocks",
+      "newListing"
+    ],
+    "stockToken": {
+      "isStockToken": true,
+      "issuer": "Backed Finance / Binance",
+      "isVerifiedIssuer": true,
+      "underlyingTicker": "IONQ",
+      "underlyingName": "Quantinuum (非上市)",
+      "tokenType": "single",
+      "warnings": [],
+      "anchor": {
+        "onChainPrice": 53.64,
+        "realStockPrice": 32.84,
+        "deviationPct": 63.34,
+        "status": "major_deviation"
+      }
+    }
+  },
+  {
+    "symbol": "SNXXB",
+    "name": "Tradr 2X Long SNDK ETF (bStocks)",
+    "binancePrice": 14.7,
+    "volume24h": 144663.3233,
+    "circulatingSupply": 152970000,
+    "marketCap": 2248659000,
+    "tags": [
+      "bStocks",
+      "newListing"
+    ],
+    "stockToken": {
+      "isStockToken": true,
+      "issuer": "Backed Finance / Binance",
+      "isVerifiedIssuer": true,
+      "underlyingTicker": "WDC",
+      "underlyingName": "Western Digital (SNDK ETF)",
+      "tokenType": "leveraged",
+      "warnings": [
+        "杠杆代币：存在强制再平衡损耗，不适合长期持有"
+      ],
+      "anchor": {
+        "onChainPrice": 14.7,
+        "realStockPrice": 519.8,
+        "deviationPct": -97.17,
+        "status": "major_deviation"
+      }
+    }
+  },
+  {
+    "symbol": "TQQQB",
+    "name": "ProShares UltraPro QQQ (bStocks)",
+    "binancePrice": 65.48,
+    "volume24h": 19690.6696,
+    "circulatingSupply": 485850000,
+    "marketCap": 31813458000.000004,
+    "tags": [
+      "bStocks",
+      "newListing"
+    ],
+    "stockToken": {
+      "isStockToken": true,
+      "issuer": "Backed Finance / Binance",
+      "isVerifiedIssuer": true,
+      "underlyingTicker": "TQQQ",
+      "underlyingName": "ProShares UltraPro QQQ",
+      "tokenType": "etf",
+      "warnings": [],
+      "anchor": {
+        "onChainPrice": 65.48,
+        "realStockPrice": 64,
+        "deviationPct": 2.31,
+        "status": "minor_deviation"
+      }
+    }
+  }
+]

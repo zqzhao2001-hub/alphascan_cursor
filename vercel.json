@@ -1,0 +1,7 @@
+{
+  "crons": [
+    { "path": "/api/cron/daily?trending=15&new=10", "schedule": "0 0 * * *" },
+    { "path": "/api/cron/daily?trending=0&new=10", "schedule": "0 8,16 * * *" },
+    { "path": "/api/cron/verify?limit=60", "schedule": "*/10 * * * *" }
+  ]
+}
